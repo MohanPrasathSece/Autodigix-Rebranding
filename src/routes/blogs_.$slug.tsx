@@ -601,6 +601,22 @@ function BlogPostPage() {
                         ))}
                       </div>
                     )}
+                    {section.links && section.links.length > 0 && (
+                      <div className="flex flex-wrap gap-3 pt-2">
+                        {section.links.map((link, lIdx) => (
+                          <a
+                            key={lIdx}
+                            href={link.href}
+                            {...(link.external
+                              ? { target: "_blank", rel: "noopener noreferrer" }
+                              : {})}
+                            className="inline-flex items-center gap-1.5 text-sm md:text-base font-bold text-[var(--ink)] underline decoration-gold underline-offset-4 hover:text-gold"
+                          >
+                            {link.text} <ArrowUpRight className="w-4 h-4 inline" />
+                          </a>
+                        ))}
+                      </div>
+                    )}
                   </>
                 )}
 

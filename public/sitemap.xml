@@ -63,7 +63,7 @@
   <!-- Blogs & Growth Insights — content marketing -->
   <url>
     <loc>https://autodigix.in/blogs</loc>
-    <lastmod>2026-10-12</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -80,6 +80,14 @@
   <url>
     <loc>https://autodigix.in/blogs/ai-agents-digital-marketing-2026</loc>
     <lastmod>2026-10-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog Post: AI Calling Agents for Small Businesses -->
+  <url>
+    <loc>https://autodigix.in/blogs/ai-calling-agents-small-businesses</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
