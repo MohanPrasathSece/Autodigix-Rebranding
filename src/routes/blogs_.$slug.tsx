@@ -40,8 +40,8 @@ export const Route = createFileRoute("/blogs_/$slug")({
       };
     }
     const post = loaderData.post;
-    const postUrl = `https://autodigix.in/blogs/${post.slug}`;
-    const imageUrl = `https://autodigix.in${post.bannerImage}`;
+    const postUrl = `https://www.autodigix.com/blogs/${post.slug}`;
+    const imageUrl = `https://www.autodigix.com${post.bannerImage}`;
 
     return {
       meta: [
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/blogs_/$slug")({
               "@type": "Organization",
               name: "AutoDigiX",
               url: "https://www.autodigix.com/",
-              logo: "https://autodigix.in/logo.png",
+              logo: "https://www.autodigix.com/logo.png",
             },
             mainEntityOfPage: {
               "@type": "WebPage",
@@ -99,13 +99,13 @@ export const Route = createFileRoute("/blogs_/$slug")({
                 "@type": "ListItem",
                 position: 1,
                 name: "Home",
-                item: "https://autodigix.in/",
+                item: "https://www.autodigix.com/",
               },
               {
                 "@type": "ListItem",
                 position: 2,
                 name: "Blogs",
-                item: "https://autodigix.in/blogs",
+                item: "https://www.autodigix.com/blogs",
               },
               {
                 "@type": "ListItem",
@@ -598,6 +598,22 @@ function BlogPostPage() {
                           >
                             {p}
                           </p>
+                        ))}
+                      </div>
+                    )}
+                    {section.links && section.links.length > 0 && (
+                      <div className="flex flex-wrap gap-3 pt-2">
+                        {section.links.map((link, lIdx) => (
+                          <a
+                            key={lIdx}
+                            href={link.href}
+                            {...(link.external
+                              ? { target: "_blank", rel: "noopener noreferrer" }
+                              : {})}
+                            className="inline-flex items-center gap-1.5 text-sm md:text-base font-bold text-[var(--ink)] underline decoration-gold underline-offset-4 hover:text-gold"
+                          >
+                            {link.text} <ArrowUpRight className="w-4 h-4 inline" />
+                          </a>
                         ))}
                       </div>
                     )}

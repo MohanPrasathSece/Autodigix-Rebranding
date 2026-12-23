@@ -19,9 +19,9 @@ export const Route = createFileRoute("/portfolio")({
         content:
           "View our portfolio of successful Web3 and cryptocurrency projects showcasing ROI driven by our digital marketing and AI automation strategies.",
       },
-      { property: "og:url", content: "https://autodigix.in/portfolio" },
+      { property: "og:url", content: "https://www.autodigix.com/portfolio" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/portfolio" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/portfolio" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/portfolio")({
           "@type": "CollectionPage",
           name: "Portfolio & Crypto Case Studies",
           description: "View our portfolio of successful Web3 and cryptocurrency projects showcasing ROI driven by our digital marketing and AI automation strategies.",
-          url: "https://autodigix.in/portfolio"
+          url: "https://www.autodigix.com/portfolio"
         }),
       }
     ],

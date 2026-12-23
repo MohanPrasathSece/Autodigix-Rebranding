@@ -24,24 +24,24 @@ export const Route = createFileRoute("/contact")({
         content:
           "Contact AutoDigiX for digital marketing, SEO, Google Ads, Meta Ads, social media, website development and AI automation services.",
       },
-      { property: "og:url", content: "https://autodigix.in/contact" },
+      { property: "og:url", content: "https://www.autodigix.com/contact" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/contact" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/contact" }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          "@id": "https://autodigix.in/contact#webpage",
-          url: "https://autodigix.in/contact",
+          "@id": "https://www.autodigix.com/contact#webpage",
+          url: "https://www.autodigix.com/contact",
           name: "Contact AutoDigiX | Digital Marketing Agency",
           description:
             "Contact AutoDigiX for digital marketing, SEO, Google Ads, Meta Ads, social media, website development and AI automation services.",
           headline: "Contact AutoDigiX – Digital Marketing Agency",
           keywords:
             "digital marketing agency near me, marketing agency near me, SEO agency near me",
-          isPartOf: { "@id": "https://autodigix.in/#website" },
+          isPartOf: { "@id": "https://www.autodigix.com/#website" },
           hasPart: [
             {
               "@type": "WebPageElement",
@@ -72,15 +72,15 @@ export const Route = createFileRoute("/contact")({
           breadcrumb: {
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://autodigix.in/" },
-              { "@type": "ListItem", position: 2, name: "Contact", item: "https://autodigix.in/contact" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.autodigix.com/" },
+              { "@type": "ListItem", position: 2, name: "Contact", item: "https://www.autodigix.com/contact" },
             ],
           },
           publisher: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
           },
         }),
       },
@@ -92,13 +92,13 @@ export const Route = createFileRoute("/contact")({
           name: "Contact AutoDigiX — Digital Marketing Agency Near Me",
           description:
             "Contact AutoDigiX for digital marketing, SEO, Google Ads, Meta Ads, social media, website development and AI automation services.",
-          url: "https://autodigix.in/contact",
+          url: "https://www.autodigix.com/contact",
           mainEntity: {
             "@type": "LocalBusiness",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
+            url: "https://www.autodigix.com",
             telephone: "+91-8639191907",
-            email: "hello@autodigix.in",
+            email: "info@autodigix.com",
             address: {
               "@type": "PostalAddress",
               addressCountry: "IN",

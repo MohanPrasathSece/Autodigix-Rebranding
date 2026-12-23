@@ -20,9 +20,9 @@ export const Route = createFileRoute("/partnerships")({
         content:
           "Collaborative growth ecosystems. Discover how AutoDigiX partners with Zyra Digitals and industry leaders to deliver growth and automation.",
       },
-      { property: "og:url", content: "https://autodigix.in/partnerships" },
+      { property: "og:url", content: "https://www.autodigix.com/partnerships" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/partnerships" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/partnerships" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/partnerships")({
           "@type": "AboutPage",
           name: "Partnerships & Alliances",
           description: "Collaborative growth ecosystems. Discover how AutoDigiX partners with Zyra Digitals and industry leaders to deliver growth and automation.",
-          url: "https://autodigix.in/partnerships"
+          url: "https://www.autodigix.com/partnerships"
         }),
       }
     ],

@@ -36,8 +36,8 @@ export const Route = createFileRoute("/blogs")({
         content:
           "Battle-tested frameworks, AI automation guides, and performance marketing strategies.",
       },
-      { property: "og:url", content: "https://autodigix.in/blogs" },
-      { property: "og:image", content: "https://autodigix.in/blog1-banner.png" },
+      { property: "og:url", content: "https://www.autodigix.com/blogs" },
+      { property: "og:image", content: "https://www.autodigix.com/blog1-banner.png" },
       { property: "og:type", content: "blog" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Blogs & Growth Intelligence · AutoDigiX" },
@@ -46,9 +46,9 @@ export const Route = createFileRoute("/blogs")({
         content:
           "Battle-tested frameworks, AI automation guides, and performance marketing strategies.",
       },
-      { name: "twitter:image", content: "https://autodigix.in/blog1-banner.png" },
+      { name: "twitter:image", content: "https://www.autodigix.com/blog1-banner.png" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/blogs" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/blogs" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -58,12 +58,12 @@ export const Route = createFileRoute("/blogs")({
           name: "AutoDigiX Growth & AI Automation Blog",
           description:
             "Tactical articles, case studies, and engineering frameworks on AI automation, digital marketing, and revenue scaling.",
-          url: "https://autodigix.in/blogs",
+          url: "https://www.autodigix.com/blogs",
           publisher: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
           },
         }),
       },

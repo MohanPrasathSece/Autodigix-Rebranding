@@ -25,23 +25,23 @@ export const Route = createFileRoute("/about")({
         content:
           "Learn about AutoDigiX, a digital marketing company helping businesses grow with SEO, paid advertising, social media, websites and AI automation.",
       },
-      { property: "og:url", content: "https://autodigix.in/about" },
+      { property: "og:url", content: "https://www.autodigix.com/about" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/about" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/about" }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          "@id": "https://autodigix.in/about#webpage",
-          url: "https://autodigix.in/about",
+          "@id": "https://www.autodigix.com/about#webpage",
+          url: "https://www.autodigix.com/about",
           name: "About AutoDigiX | Digital Marketing Company",
           description:
             "Learn about AutoDigiX, a digital marketing company helping businesses grow with SEO, paid advertising, social media, websites and AI automation.",
           headline: "About AutoDigiX – Digital Marketing Company",
           keywords: "digital marketing company",
-          isPartOf: { "@id": "https://autodigix.in/#website" },
+          isPartOf: { "@id": "https://www.autodigix.com/#website" },
           hasPart: [
             {
               "@type": "WebPageElement",
@@ -72,15 +72,15 @@ export const Route = createFileRoute("/about")({
           breadcrumb: {
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://autodigix.in/" },
-              { "@type": "ListItem", position: 2, name: "About", item: "https://autodigix.in/about" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.autodigix.com/" },
+              { "@type": "ListItem", position: 2, name: "About", item: "https://www.autodigix.com/about" },
             ],
           },
           publisher: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
           },
         }),
       },
@@ -92,12 +92,12 @@ export const Route = createFileRoute("/about")({
           name: "About AutoDigiX — Leading Digital Marketing Company",
           description:
             "AutoDigiX is a leading digital marketing company founded by Praveen Gorla, combining performance marketing, SEO, Google Ads, AI automation, and growth strategy.",
-          url: "https://autodigix.in/about",
+          url: "https://www.autodigix.com/about",
           mainEntity: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
             foundingDate: "2022",
             founder: {
               "@type": "Person",

@@ -71,20 +71,22 @@ export const Route = createRootRoute({
       { property: "og:title", content: "AutoDigiX · AI Automation & Digital Marketing Agency" },
       {
         property: "og:description",
-        content: "Performance Marketing • SEO Agency • Google & Meta Ads • AI Automation • Social Media Marketing",
+        content:
+          "Performance Marketing • SEO Agency • Google & Meta Ads • AI Automation • Social Media Marketing",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "https://autodigix.in" },
-      { property: "og:image", content: "https://autodigix.in/logo.png" },
+      { property: "og:url", content: "https://www.autodigix.com" },
+      { property: "og:image", content: "https://www.autodigix.com/logo.png" },
       { property: "og:locale", content: "en_IN" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@autodigix" },
       { name: "twitter:title", content: "AutoDigiX · AI Automation & Digital Marketing Agency" },
       {
         name: "twitter:description",
-        content: "Performance Marketing • SEO Agency • Google & Meta Ads • AI Automation • Social Media Marketing",
+        content:
+          "Performance Marketing • SEO Agency • Google & Meta Ads • AI Automation • Social Media Marketing",
       },
-      { name: "twitter:image", content: "https://autodigix.in/logo.png" },
+      { name: "twitter:image", content: "https://www.autodigix.com/logo.png" },
     ],
     links: [{ rel: "stylesheet", href: appCss }],
     scripts: [
@@ -94,16 +96,20 @@ export const Route = createRootRoute({
           "@context": "https://schema.org",
           "@type": "Organization",
           name: "AutoDigiX",
-          url: "https://autodigix.in",
-          logo: "https://autodigix.in/logo.png",
+          url: "https://www.autodigix.com",
+          logo: "https://www.autodigix.com/logo.png",
           description:
             "AutoDigiX is a leading digital marketing agency offering SEO, Google Ads, Meta Ads, social media marketing, AI automation, and web development services.",
           foundingDate: "2022",
           address: {
             "@type": "PostalAddress",
+            streetAddress: "Sidharth Nagar, SR Nagar",
+            addressLocality: "Hyderabad",
+            addressRegion: "Telangana",
+            postalCode: "500038",
             addressCountry: "IN",
-            addressRegion: "India",
           },
+          email: "info@autodigix.com",
           areaServed: [
             { "@type": "Country", name: "India" },
             { "@type": "AdministrativeArea", name: "Global" },
@@ -129,11 +135,6 @@ export const Route = createRootRoute({
             telephone: "+91-8639191907",
             contactType: "customer service",
             availableLanguage: ["English", "Hindi"],
-          },
-          potentialAction: {
-            "@type": "SearchAction",
-            target: "https://autodigix.in/?s={search_term_string}",
-            "query-input": "required name=search_term_string",
           },
         }),
       },

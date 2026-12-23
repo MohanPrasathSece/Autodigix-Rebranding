@@ -42,9 +42,9 @@ export const Route = createFileRoute("/careers")({
         content:
           "Hiring 2025 graduates for Digital Marketing & AI Automation Internships. We value pure skills and strong communication.",
       },
-      { property: "og:url", content: "https://autodigix.in/careers" },
+      { property: "og:url", content: "https://www.autodigix.com/careers" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/careers" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/careers" }],
   }),
   component: CareersPage,
 });

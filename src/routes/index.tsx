@@ -8,7 +8,7 @@ import { CoursesSection } from "../components/sections/CoursesSection";
 
 import { Testimonials } from "../components/sections/Testimonials";
 import { LogoMarquee } from "../components/sections/LogoMarquee";
-import { FAQSection } from "../components/sections/FAQSection";
+import { FAQSection, faqs } from "../components/sections/FAQSection";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -30,23 +30,23 @@ export const Route = createFileRoute("/")({
         content:
           "AutoDigiX helps businesses scale with data-driven performance marketing, AI automation systems, and growth strategies in India and globally.",
       },
-      { property: "og:url", content: "https://autodigix.in/" },
+      { property: "og:url", content: "https://www.autodigix.com/" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/" }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          "@id": "https://autodigix.in/#webpage",
-          url: "https://autodigix.in/",
+          "@id": "https://www.autodigix.com/#webpage",
+          url: "https://www.autodigix.com/",
           name: "AutoDigiX · AI Automation & Digital Marketing",
           description:
             "AutoDigiX helps businesses scale with data-driven performance marketing, AI automation systems, and growth strategies in India and globally.",
           headline: "Digital Marketing Agency for Business Growth",
           keywords: "digital marketing agency, digital marketing near me, online marketing agency",
-          isPartOf: { "@id": "https://autodigix.in/#website" },
+          isPartOf: { "@id": "https://www.autodigix.com/#website" },
           about: { "@type": "Organization", name: "AutoDigiX" },
           hasPart: [
             {
@@ -82,15 +82,15 @@ export const Route = createFileRoute("/")({
                 "@type": "ListItem",
                 position: 1,
                 name: "Home",
-                item: "https://autodigix.in/",
+                item: "https://www.autodigix.com/",
               },
             ],
           },
           publisher: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
           },
         }),
       },
@@ -99,18 +99,23 @@ export const Route = createFileRoute("/")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "LocalBusiness",
-          "@id": "https://autodigix.in/#organization",
+          "@id": "https://www.autodigix.com/#organization",
           name: "AutoDigiX",
-          image: "https://autodigix.in/logo.png",
+          image: "https://www.autodigix.com/logo.png",
           description:
             "AutoDigiX helps businesses scale with data-driven performance marketing, AI automation systems, and growth strategies in India and globally.",
-          url: "https://autodigix.in",
+          url: "https://www.autodigix.com",
           telephone: "+91-8639191907",
           priceRange: "₹₹",
           address: {
             "@type": "PostalAddress",
+            streetAddress: "Sidharth Nagar, SR Nagar",
+            addressLocality: "Hyderabad",
+            addressRegion: "Telangana",
+            postalCode: "500038",
             addressCountry: "IN",
           },
+          email: "info@autodigix.com",
           areaServed: [
             { "@type": "Country", name: "India" },
             { "@type": "AdministrativeArea", name: "Global" },
@@ -132,9 +137,20 @@ export const Route = createFileRoute("/")({
           ],
         }),
       },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqs.map((f) => ({
+            "@type": "Question",
+            name: f.q,
+            acceptedAnswer: { "@type": "Answer", text: f.a },
+          })),
+        }),
+      },
     ],
   }),
-
 
   component: Index,
 });

@@ -31,9 +31,9 @@ export const Route = createFileRoute("/courses")({
         content:
           "Learn digital marketing with practical courses from AutoDigiX. Build skills in SEO, Google Ads, Meta Ads, social media and online marketing.",
       },
-      { property: "og:url", content: "https://autodigix.in/courses" },
+      { property: "og:url", content: "https://www.autodigix.com/courses" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/courses" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/courses" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -41,7 +41,7 @@ export const Route = createFileRoute("/courses")({
           "@context": "https://schema.org",
           "@type": "ItemList",
           name: "AutoDigiX Digital Marketing & Tech Courses",
-          url: "https://autodigix.in/courses",
+          url: "https://www.autodigix.com/courses",
           description: "30-day live digital marketing courses online with internship support, certification, and AI-integrated curriculum.",
           itemListElement: [
             {
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/courses")({
                 "@type": "Course",
                 name: "AI Automation Course",
                 description: "30-day live AI automation course covering N8N, Make.com, AI chatbots, OpenAI API, CRM automation, and real-world business workflows.",
-                url: "https://autodigix.in/courses",
+                url: "https://www.autodigix.com/courses",
                 courseMode: ["online", "onsite"],
                 educationalLevel: "beginner",
                 hasCourseInstance: {
@@ -69,7 +69,7 @@ export const Route = createFileRoute("/courses")({
                 provider: {
                   "@type": "Organization",
                   name: "AutoDigiX",
-                  sameAs: "https://autodigix.in",
+                  sameAs: "https://www.autodigix.com",
                 },
               },
             },
@@ -80,7 +80,7 @@ export const Route = createFileRoute("/courses")({
                 "@type": "Course",
                 name: "Web Development Course with Internship",
                 description: "30-day online web development course covering HTML, CSS, JavaScript, React, AI coding tools, and deployment. Includes internship support and certification.",
-                url: "https://autodigix.in/courses",
+                url: "https://www.autodigix.com/courses",
                 courseMode: ["online", "onsite"],
                 educationalLevel: "beginner",
                 hasCourseInstance: {
@@ -98,7 +98,7 @@ export const Route = createFileRoute("/courses")({
                 provider: {
                   "@type": "Organization",
                   name: "AutoDigiX",
-                  sameAs: "https://autodigix.in",
+                  sameAs: "https://www.autodigix.com",
                 },
               },
             },
@@ -109,7 +109,7 @@ export const Route = createFileRoute("/courses")({
                 "@type": "Course",
                 name: "Digital Marketing Course Online",
                 description: "30-day online digital marketing course for beginners — covers Meta Ads, Google Ads, SEO, AI digital marketing, analytics, and live campaign practice. Certification + internship support included.",
-                url: "https://autodigix.in/courses",
+                url: "https://www.autodigix.com/courses",
                 courseMode: ["online", "onsite"],
                 educationalLevel: "beginner",
                 hasCourseInstance: {
@@ -127,7 +127,7 @@ export const Route = createFileRoute("/courses")({
                 provider: {
                   "@type": "Organization",
                   name: "AutoDigiX",
-                  sameAs: "https://autodigix.in",
+                  sameAs: "https://www.autodigix.com",
                 },
               },
             },
@@ -139,15 +139,15 @@ export const Route = createFileRoute("/courses")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "WebPage",
-          "@id": "https://autodigix.in/courses#webpage",
-          url: "https://autodigix.in/courses",
+          "@id": "https://www.autodigix.com/courses#webpage",
+          url: "https://www.autodigix.com/courses",
           name: "Digital Marketing Courses | Learn & Grow | AutoDigiX",
           description:
             "Learn digital marketing with practical courses from AutoDigiX. Build skills in SEO, Google Ads, Meta Ads, social media and online marketing.",
           headline: "Digital Marketing Courses & Training",
           keywords:
             "digital marketing course, digital marketing courses, digital marketing training, digital marketing course online, online digital marketing course, digital marketing course for beginners, digital marketing certification course, digital marketing course with internship, AI digital marketing course, digital marketing classes",
-          isPartOf: { "@id": "https://autodigix.in/#website" },
+          isPartOf: { "@id": "https://www.autodigix.com/#website" },
           hasPart: [
             {
               "@type": "WebPageElement",
@@ -178,15 +178,15 @@ export const Route = createFileRoute("/courses")({
           breadcrumb: {
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://autodigix.in/" },
-              { "@type": "ListItem", position: 2, name: "Courses", item: "https://autodigix.in/courses" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.autodigix.com/" },
+              { "@type": "ListItem", position: 2, name: "Courses", item: "https://www.autodigix.com/courses" },
             ],
           },
           publisher: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
           },
         }),
       },
