@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Plus, Minus } from "lucide-react";
 import { Reveal } from "../Reveal";
 
-const faqs = [
+export const faqs = [
   {
     q: "How fast can we see results from performance marketing?",
     a: "We launch initial campaigns within 10 to 14 business days after discovery. Because we focus on targeted search and database activation (Meta, Google, and email networks), you start capturing qualified leads within the first week of activation.",
@@ -23,6 +23,26 @@ const faqs = [
   {
     q: "How is pricing structured for agency projects?",
     a: "We structure pricing on project-based milestones or transparent monthly retention models tailored to the scope of your lead generation and automation goals. Connect with us on WhatsApp to map out a custom blueprint.",
+  },
+  {
+    q: "What is workflow automation for a small business?",
+    a: "Software takes over repeat tasks like lead follow-ups, invoices, reminders and reports, and passes data between your apps without anyone copying it across. Your team gets hours back each week, fewer things slip through, and customers hear back faster.",
+  },
+  {
+    q: "How long does it take to build a custom AI agent?",
+    a: "A focused agent for one job, like answering enquiries or booking calls, usually takes 2 to 6 weeks. Agents that connect to several systems or handle complex decisions take longer. A short discovery call sets the scope and timeline before any work starts.",
+  },
+  {
+    q: "What can WhatsApp Business automation do?",
+    a: "It can send instant replies, payment and appointment reminders, offers, greetings and order updates, and it can capture leads straight into your CRM. Customers get answers at any hour, and your team steps in only when a conversation needs a person.",
+  },
+  {
+    q: "How long does SEO take to show results?",
+    a: "Most sites see early movement in 3 to 6 months, and steadier traffic gains in 6 to 12 months. Timing depends on competition, how healthy the site is technically, and how often new content goes up. Local SEO and Google Business Profile work often shows results sooner.",
+  },
+  {
+    q: "Can an agency abroad handle my project fully online?",
+    a: "Yes. Scoping, design reviews, progress updates and launch can all happen over video calls, shared boards and chat. You see work at each milestone and give feedback the same way, so no in-person meeting is needed.",
   },
 ];
 
@@ -74,6 +94,8 @@ function FAQCard({
         </div>
       </button>
 
+      {/* Closed answers stay in the HTML, hidden, so search engines and the FAQ schema can read them. */}
+      {!isOpen && <p hidden>{a}</p>}
       <AnimatePresence initial={false}>
         {isOpen && (
           <motion.div

@@ -44,9 +44,9 @@ export const Route = createFileRoute("/services")({
         content:
           "AutoDigiX digital marketing services including SEO, Google Ads, Meta Ads, social media marketing, website development and AI automation.",
       },
-      { property: "og:url", content: "https://autodigix.in/services" },
+      { property: "og:url", content: "https://www.autodigix.com/services" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/services" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/services" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -54,7 +54,7 @@ export const Route = createFileRoute("/services")({
           "@context": "https://schema.org",
           "@type": "ItemList",
           name: "AutoDigiX Digital Marketing Services",
-          url: "https://autodigix.in/services",
+          url: "https://www.autodigix.com/services",
           description: "Comprehensive digital marketing services including SEO, Google Ads, Meta Ads, social media marketing, and website development.",
           itemListElement: [
             {
@@ -65,8 +65,8 @@ export const Route = createFileRoute("/services")({
                 name: "Digital Marketing",
                 serviceType: ["Digital Marketing Agency", "Performance Marketing"],
                 description: "Full-funnel growth marketing and creative brand positioning.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=digital-marketing",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=digital-marketing",
               },
             },
             {
@@ -77,8 +77,8 @@ export const Route = createFileRoute("/services")({
                 name: "SEO Optimization",
                 serviceType: ["SEO Agency", "Local SEO Services", "SEO Optimization"],
                 description: "On-page, technical, and local SEO services to improve organic rankings.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=seo-optimization",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=seo-optimization",
               },
             },
             {
@@ -89,8 +89,8 @@ export const Route = createFileRoute("/services")({
                 name: "Google & Meta Ads",
                 serviceType: ["Google Ads Agency", "Meta Ads Agency", "PPC Management"],
                 description: "Paid traffic campaigns optimized for conversions and high ROAS.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=google-meta-ads",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=google-meta-ads",
               },
             },
             {
@@ -101,8 +101,8 @@ export const Route = createFileRoute("/services")({
                 name: "Lead Generation",
                 serviceType: ["B2B Lead Generation", "Outbound Funnel Systems"],
                 description: "Structured outbound pipelines to acquire high-value clients.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=lead-generation",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=lead-generation",
               },
             },
             {
@@ -113,8 +113,8 @@ export const Route = createFileRoute("/services")({
                 name: "AI Automations",
                 serviceType: ["AI Automation", "Workflow Automation"],
                 description: "Automated workflows using N8N, Zapier, and Make that eliminate operational overhead.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=ai-automations",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=ai-automations",
               },
             },
             {
@@ -125,8 +125,8 @@ export const Route = createFileRoute("/services")({
                 name: "Software Development",
                 serviceType: ["Software Engineering", "Full-Stack Development"],
                 description: "Scalable backend architectures and full-stack software solutions.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=software-development",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=software-development",
               },
             },
             {
@@ -137,8 +137,8 @@ export const Route = createFileRoute("/services")({
                 name: "Website Development",
                 serviceType: ["Website Design", "Web App Development"],
                 description: "High-performance, modern responsive websites built to convert.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=website-development",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=website-development",
               },
             },
             {
@@ -149,8 +149,8 @@ export const Route = createFileRoute("/services")({
                 name: "Mobile Apps",
                 serviceType: ["Mobile App Development", "iOS & Android Apps"],
                 description: "Cross-platform iOS and Android applications with native performance.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=mobile-apps",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=mobile-apps",
               },
             },
             {
@@ -161,8 +161,8 @@ export const Route = createFileRoute("/services")({
                 name: "Custom CRMs",
                 serviceType: ["Custom CRM", "Lead Management Database"],
                 description: "Tailor-made CRM portals and lead management databases.",
-                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://autodigix.in" },
-                url: "https://autodigix.in/services?service=custom-crms",
+                provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
+                url: "https://www.autodigix.com/services?service=custom-crms",
               },
             },
           ],

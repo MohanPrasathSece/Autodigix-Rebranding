@@ -40,8 +40,8 @@ export const Route = createFileRoute("/blogs_/$slug")({
       };
     }
     const post = loaderData.post;
-    const postUrl = `https://autodigix.in/blogs/${post.slug}`;
-    const imageUrl = `https://autodigix.in${post.bannerImage}`;
+    const postUrl = `https://www.autodigix.com/blogs/${post.slug}`;
+    const imageUrl = `https://www.autodigix.com${post.bannerImage}`;
 
     return {
       meta: [
@@ -78,7 +78,7 @@ export const Route = createFileRoute("/blogs_/$slug")({
               "@type": "Organization",
               name: "AutoDigiX",
               url: "https://www.autodigix.com/",
-              logo: "https://autodigix.in/logo.png",
+              logo: "https://www.autodigix.com/logo.png",
             },
             mainEntityOfPage: {
               "@type": "WebPage",
@@ -99,13 +99,13 @@ export const Route = createFileRoute("/blogs_/$slug")({
                 "@type": "ListItem",
                 position: 1,
                 name: "Home",
-                item: "https://autodigix.in/",
+                item: "https://www.autodigix.com/",
               },
               {
                 "@type": "ListItem",
                 position: 2,
                 name: "Blogs",
-                item: "https://autodigix.in/blogs",
+                item: "https://www.autodigix.com/blogs",
               },
               {
                 "@type": "ListItem",

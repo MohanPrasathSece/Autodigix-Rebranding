@@ -38,9 +38,9 @@ export const Route = createFileRoute("/privacy")({
         property: "og:description",
         content: "Transparent information on how AutoDigiX safeguards your personal and business data.",
       },
-      { property: "og:url", content: "https://autodigix.in/privacy" },
+      { property: "og:url", content: "https://www.autodigix.com/privacy" },
     ],
-    links: [{ rel: "canonical", href: "https://autodigix.in/privacy" }],
+    links: [{ rel: "canonical", href: "https://www.autodigix.com/privacy" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -49,18 +49,18 @@ export const Route = createFileRoute("/privacy")({
           "@type": "WebPage",
           name: "Privacy Policy · AutoDigiX",
           description: "Privacy policy and data governance practices of AutoDigiX.",
-          url: "https://autodigix.in/privacy",
+          url: "https://www.autodigix.com/privacy",
           publisher: {
             "@type": "Organization",
             name: "AutoDigiX",
-            url: "https://autodigix.in",
-            logo: "https://autodigix.in/logo.png",
+            url: "https://www.autodigix.com",
+            logo: "https://www.autodigix.com/logo.png",
           },
           breadcrumb: {
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://autodigix.in/" },
-              { "@type": "ListItem", position: 2, name: "Privacy Policy", item: "https://autodigix.in/privacy" },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.autodigix.com/" },
+              { "@type": "ListItem", position: 2, name: "Privacy Policy", item: "https://www.autodigix.com/privacy" },
             ],
           },
         }),
@@ -189,7 +189,7 @@ function PrivacyPage() {
                   AutoDigiX (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), founded by Praveen Gorla, operates as an AI Automation and Digital Marketing agency offering performance marketing, search engine optimization (SEO), paid media advertising (Google Ads, Meta Ads), custom web development, and revenue operations infrastructure.
                 </p>
                 <p>
-                  This Privacy Policy outlines the types of personal and business information we collect when you browse <strong className="text-[var(--ink)]">https://autodigix.in</strong>, engage our consulting services, enroll in our courses or webinars, or interact with our automated systems.
+                  This Privacy Policy outlines the types of personal and business information we collect when you browse <strong className="text-[var(--ink)]">https://www.autodigix.com</strong>, engage our consulting services, enroll in our courses or webinars, or interact with our automated systems.
                 </p>
                 <div className="p-4 rounded-2xl bg-[var(--beige)] border border-[var(--ink)]/5 mt-4">
                   <p className="text-xs md:text-sm text-[var(--ink)] font-medium flex items-start gap-2">

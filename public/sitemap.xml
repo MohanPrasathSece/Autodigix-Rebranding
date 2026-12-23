@@ -6,7 +6,7 @@
 
   <!-- Homepage — highest priority, updated frequently -->
   <url>
-    <loc>https://autodigix.in/</loc>
+    <loc>https://www.autodigix.com/</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
@@ -14,7 +14,7 @@
 
   <!-- Services — core revenue page, high priority -->
   <url>
-    <loc>https://autodigix.in/services</loc>
+    <loc>https://www.autodigix.com/services</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -22,7 +22,7 @@
 
   <!-- Courses — high-traffic keyword page -->
   <url>
-    <loc>https://autodigix.in/courses</loc>
+    <loc>https://www.autodigix.com/courses</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
@@ -30,7 +30,7 @@
 
   <!-- About — digital marketing company keyword page -->
   <url>
-    <loc>https://autodigix.in/about</loc>
+    <loc>https://www.autodigix.com/about</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -38,7 +38,7 @@
 
   <!-- Portfolio — social proof page -->
   <url>
-    <loc>https://autodigix.in/portfolio</loc>
+    <loc>https://www.autodigix.com/portfolio</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -46,7 +46,7 @@
 
   <!-- Partnerships — lead gen page -->
   <url>
-    <loc>https://autodigix.in/partnerships</loc>
+    <loc>https://www.autodigix.com/partnerships</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -54,7 +54,7 @@
 
   <!-- Careers — hiring & talent acquisition -->
   <url>
-    <loc>https://autodigix.in/careers</loc>
+    <loc>https://www.autodigix.com/careers</loc>
     <lastmod>2026-11-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -62,7 +62,7 @@
 
   <!-- Blogs & Growth Insights — content marketing -->
   <url>
-    <loc>https://autodigix.in/blogs</loc>
+    <loc>https://www.autodigix.com/blogs</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -70,7 +70,7 @@
 
   <!-- Blog Post: SEO Trends in 2026 -->
   <url>
-    <loc>https://autodigix.in/blogs/seo-trends-2026</loc>
+    <loc>https://www.autodigix.com/blogs/seo-trends-2026</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -78,7 +78,7 @@
 
   <!-- Blog Post: AI Agents in Digital Marketing: The Next Big Trend in 2026 -->
   <url>
-    <loc>https://autodigix.in/blogs/ai-agents-digital-marketing-2026</loc>
+    <loc>https://www.autodigix.com/blogs/ai-agents-digital-marketing-2026</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -86,7 +86,7 @@
 
   <!-- Blog Post: AI Calling Agents for Small Businesses -->
   <url>
-    <loc>https://autodigix.in/blogs/ai-calling-agents-small-businesses</loc>
+    <loc>https://www.autodigix.com/blogs/ai-calling-agents-small-businesses</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -94,7 +94,7 @@
 
   <!-- Privacy Policy — legal compliance -->
   <url>
-    <loc>https://autodigix.in/privacy</loc>
+    <loc>https://www.autodigix.com/privacy</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -102,7 +102,7 @@
 
   <!-- Contact — local SEO "near me" keyword page -->
   <url>
-    <loc>https://autodigix.in/contact</loc>
+    <loc>https://www.autodigix.com/contact</loc>
     <lastmod>2026-08-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
