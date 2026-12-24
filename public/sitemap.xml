@@ -63,7 +63,7 @@
   <!-- Blogs & Growth Insights — content marketing -->
   <url>
     <loc>https://www.autodigix.com/blogs</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -80,6 +80,14 @@
   <url>
     <loc>https://www.autodigix.com/blogs/ai-agents-digital-marketing-2026</loc>
     <lastmod>2026-10-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog Post: WhatsApp Automation for Small Businesses -->
+  <url>
+    <loc>https://www.autodigix.com/blogs/whatsapp-automation-small-business</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
