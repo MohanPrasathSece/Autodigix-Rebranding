@@ -94,8 +94,9 @@ function FAQCard({
         </div>
       </button>
 
-      {/* Closed answers stay in the HTML, hidden, so search engines and the FAQ schema can read them. */}
-      {!isOpen && <p hidden>{a}</p>}
+      {/* Closed answers stay in the page text (visually hidden, not display:none), so search
+          engines and AI tools can read them and they match the FAQ schema. */}
+      {!isOpen && <p className="sr-only">{a}</p>}
       <AnimatePresence initial={false}>
         {isOpen && (
           <motion.div

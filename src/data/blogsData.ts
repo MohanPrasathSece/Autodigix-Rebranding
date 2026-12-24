@@ -50,6 +50,159 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    "id": "whatsapp-automation-small-business",
+    "slug": "whatsapp-automation-small-business",
+    "title": "WhatsApp Automation for Small Businesses: What to Automate First",
+    "seoTitle": "WhatsApp Automation for Small Businesses: What to Automate First | AutoDigiX",
+    "metaDescription": "A practical guide to WhatsApp automation for small businesses: the Business app vs the API, 6 tasks to automate first, a 4-step setup and the mistakes that get numbers blocked.",
+    "focusKeyphrase": "WhatsApp automation for small businesses",
+    "excerpt": "WhatsApp Business app or API, the 6 tasks worth automating first, a 4-step setup, and the mistakes that get business numbers blocked.",
+    "category": "AI & Automation",
+    "date": "December 24, 2026",
+    "isoDate": "2026-12-24T10:00:00+05:30",
+    "readTime": "8 min read",
+    "bannerImage": "/blog5-banner.png",
+    "bannerAlt": "WhatsApp Automation for Small Businesses: What to Automate First - AutoDigiX",
+    "author": {
+      "name": "AutoDigiX Team",
+      "role": "AI Automation & AI Agents",
+      "avatar": "/logo.png",
+      "bio": "The AI automation team at AutoDigiX, building WhatsApp automations, AI agents and workflow automations for growing businesses."
+    },
+    "featured": true,
+    "tags": [
+      "WhatsApp automation",
+      "WhatsApp Business API",
+      "WhatsApp Business app",
+      "small business",
+      "AI automation",
+      "chatbot",
+      "appointment reminders",
+      "lead capture"
+    ],
+    "stats": "Small Business WhatsApp Guide",
+    "content": {
+      "overview": [
+        "For many customers, WhatsApp is the easiest way to reach a business. They ask about prices, book appointments, check on orders and send payment screenshots there, often outside office hours. When replies take hours, many of them move on to the next business that answers first.",
+        "WhatsApp automation helps a small team keep up. This guide explains the difference between the WhatsApp Business app and the WhatsApp Business API, the six tasks worth automating first, how to set it up in four steps, and the mistakes that most often get a business number restricted or blocked."
+      ],
+      "keyTakeaways": [
+        "WhatsApp automation sends the right message at the right moment, such as an instant reply, a reminder or an order update, without someone typing it each time.",
+        "The free WhatsApp Business app covers simple automation; the WhatsApp Business API is needed for chatbots, several team members, CRM links and messages at scale.",
+        "Start with one high-volume task, such as instant replies to enquiries or appointment reminders, before automating everything.",
+        "Always keep a clear way to reach a person, and only message people who have agreed to hear from you.",
+        "Most blocked numbers come from unsolicited bulk messages and unofficial bulk-sending tools, not from automation itself."
+      ],
+      "sections": [
+        {
+          "heading": "WhatsApp Business App vs WhatsApp Business API",
+          "paragraphs": [
+            "There are two official ways for a business to use WhatsApp, and the right one depends on how many messages you handle and what you want to automate."
+          ],
+          "bullets": [
+            "WhatsApp Business app: free to download, set up on a phone in minutes, with a business profile, catalogue, labels, quick replies, a greeting message and an away message. It suits a small team handling conversations by hand.",
+            "WhatsApp Business API (the WhatsApp Business Platform): used through Meta directly or through an approved provider. It supports chatbots, several team members on one number, links to your CRM, calendar or online store, and approved template messages for reminders and updates. Meta charges for some messages the business starts, and prices vary by country."
+          ],
+          "postParagraphs": [
+            "A simple rule: if quick replies and an away message keep up with your enquiries, the app is enough. If your team is copying details into other systems, missing chats or sending the same reminders by hand every day, the API is worth it."
+          ],
+          "highlight": "The app helps you reply faster. The API lets replies, reminders and updates happen without anyone typing them."
+        },
+        {
+          "heading": "6 Tasks to Automate First on WhatsApp",
+          "paragraphs": [
+            "These are the tasks where small businesses usually save the most time and win back the most customers:"
+          ],
+          "bullets": [
+            "Instant replies to new enquiries: greet every new chat in seconds, answer common questions such as hours, location and services, and ask what the customer needs.",
+            "Appointment booking and reminders: let customers pick a slot and send a reminder the day before, which cuts no-shows.",
+            "Order and delivery updates: confirm orders and share dispatch and delivery updates automatically, so customers stop asking where their order is.",
+            "Payment reminders and receipts: send polite reminders before a due date and confirm payments when they arrive.",
+            "Lead capture into your CRM: collect the name, need and budget range from each enquiry and save it straight to your CRM or a sheet, so no lead is lost in the chat list.",
+            "Follow-ups and review requests: check in after a visit or delivery, and ask happy customers for a Google review."
+          ],
+          "highlight": "Start with the messages your team types most often. That is where automation pays off fastest."
+        },
+        {
+          "heading": "How to Set Up WhatsApp Automation in 4 Steps",
+          "paragraphs": [
+            "A small, well-tested first flow works better than trying to automate every conversation at once."
+          ],
+          "bullets": [
+            "Step 1: Pick one use case, such as replies to new enquiries or appointment reminders, and decide what a good result looks like, for example a reply within one minute.",
+            "Step 2: Choose the app or the API, and set up a business number, verified business details and a clear display name. Make sure customers have agreed to receive messages from you.",
+            "Step 3: Write the message flow: the greeting, the questions to ask, the answers to common questions, and the point where a person takes over. For the API, submit any reminder or update messages as templates for approval.",
+            "Step 4: Connect your CRM, calendar or store, test the flow with your own team, then launch and check the results each week."
+          ],
+          "postParagraphs": [
+            "After launch, read a sample of real conversations every week. They show which answers confuse customers and which questions to add next."
+          ],
+          "links": [
+            {
+              "text": "Book a call with AutoDigiX",
+              "href": "https://calendar.app.google/J3LeEzBQJyJXbTrFA",
+              "external": true
+            },
+            {
+              "text": "AI automation services",
+              "href": "/services?service=ai-automations"
+            }
+          ],
+          "highlight": "One use case, clear handoff rules and weekly checks make a WhatsApp automation that customers actually like."
+        },
+        {
+          "heading": "Mistakes That Get Business Numbers Blocked",
+          "paragraphs": [
+            "WhatsApp watches how customers react to a business. When many people block or report a number, WhatsApp can limit how many messages it may send, or ban it. These are the most common causes:"
+          ],
+          "bullets": [
+            "Messaging people who never agreed to hear from you, such as bought lists or numbers scraped from the web.",
+            "Using unofficial bulk-sending tools or modified WhatsApp apps, which break WhatsApp's terms and often lead to bans.",
+            "Sending too many promotional messages, too often, with no clear reason for the customer to receive them.",
+            "Giving no easy way to stop messages, so annoyed customers block or report the number instead.",
+            "Letting a chatbot loop with no way to reach a person, which frustrates customers and leads to reports."
+          ],
+          "highlight": "Message people who asked to hear from you, make it easy to stop, and keep a person within reach."
+        }
+      ],
+      "actionChecklist": [
+        "List the 3 messages your team sends most often on WhatsApp.",
+        "Decide whether the WhatsApp Business app is enough or you need the API.",
+        "Pick one use case to automate first and set a goal, such as replying within one minute.",
+        "Write the flow, including when and how a person takes over.",
+        "Collect customer consent and add an easy way to opt out.",
+        "Connect your CRM or calendar, test with your team, then launch.",
+        "Review real conversations every week and improve the answers."
+      ],
+      "faqs": [
+        {
+          "question": "What is WhatsApp automation?",
+          "answer": "WhatsApp automation is software that sends and answers WhatsApp messages for your business based on rules you set. It can greet new chats, answer common questions, send reminders and order updates, and pass conversations to your team when a person is needed."
+        },
+        {
+          "question": "Do I need the WhatsApp Business API, or is the app enough?",
+          "answer": "The free WhatsApp Business app is enough for simple greeting messages, away messages and quick replies on one number. You need the WhatsApp Business API for chatbots, several team members on one number, links to a CRM or calendar, and automatic reminders or updates at scale."
+        },
+        {
+          "question": "Does WhatsApp automation cost money?",
+          "answer": "The WhatsApp Business app is free. With the API, Meta charges for some messages the business starts using approved templates, such as reminders and promotions, and prices vary by country. A provider or developer may also charge for setup and the tools that run the automation."
+        },
+        {
+          "question": "Can WhatsApp automation book appointments?",
+          "answer": "Yes. With the API, a WhatsApp flow can show free slots, book the customer into your calendar and send a reminder before the appointment. Customers can also reschedule by replying, without calling your team."
+        },
+        {
+          "question": "Will automation get my WhatsApp number banned?",
+          "answer": "Automation through the official WhatsApp Business API does not get numbers banned on its own. Bans usually come from messaging people without their consent, sending unsolicited bulk messages, or using unofficial bulk-sending tools. Message only people who agreed to hear from you, and make it easy to opt out."
+        },
+        {
+          "question": "Can customers still talk to a real person?",
+          "answer": "Yes, and they should be able to. A good WhatsApp automation hands the chat to your team when a customer asks for a person, when the question is complex, or when a sale or complaint needs a human touch."
+        }
+      ]
+    }
+  },
+  {
     "id": "ai-calling-agents-small-businesses",
     "slug": "ai-calling-agents-small-businesses",
     "title": "AI Calling Agents for Small Businesses: How They Work and How to Start",
@@ -69,7 +222,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "avatar": "/logo.png",
       "bio": "The AI automation team at AutoDigiX, building AI calling agents, AI agents and workflow automations for growing businesses."
     },
-    "featured": true,
+    "featured": false,
     "tags": [
       "AI calling agent",
       "AI voice agent",
