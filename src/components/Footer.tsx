@@ -1,3 +1,4 @@
+import { ADDRESS_TEXT } from "../lib/schema";
 import { Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Instagram, Linkedin, Facebook } from "lucide-react";
@@ -97,7 +98,8 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/services"
+                  to="/services/$slug"
+                  params={{ slug: "seo-optimization" }}
                   onClick={() => window.scrollTo(0, 0)}
                   className="hover:text-[var(--beige-light)] transition"
                 >
@@ -106,7 +108,8 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/services"
+                  to="/services/$slug"
+                  params={{ slug: "ai-automations" }}
                   onClick={() => window.scrollTo(0, 0)}
                   className="hover:text-[var(--beige-light)] transition"
                 >
@@ -115,7 +118,8 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/services"
+                  to="/services/$slug"
+                  params={{ slug: "google-meta-ads" }}
                   onClick={() => window.scrollTo(0, 0)}
                   className="hover:text-[var(--beige-light)] transition"
                 >
@@ -129,6 +133,16 @@ export function Footer() {
                   className="hover:text-[var(--beige-light)] transition"
                 >
                   Website Development
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to="/services/$slug"
+                  params={{ slug: "software-development" }}
+                  onClick={() => window.scrollTo(0, 0)}
+                  className="hover:text-[var(--beige-light)] transition"
+                >
+                  Software Development
                 </Link>
               </li>
               <li>
@@ -170,6 +184,9 @@ export function Footer() {
                 <a href="tel:+918639191907" className="hover:text-[var(--beige-light)] transition">
                   +91 8639191907
                 </a>
+              </li>
+              <li>
+                <address className="not-italic leading-relaxed">{ADDRESS_TEXT}</address>
               </li>
             </ul>
             

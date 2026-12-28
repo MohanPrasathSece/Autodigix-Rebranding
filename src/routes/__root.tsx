@@ -20,6 +20,7 @@ import { PageIntro } from "../components/PageIntro";
 import { Cursor } from "../components/Cursor";
 import { CTA } from "../components/sections/CTA";
 import { StickyCTA } from "../components/StickyCTA";
+import { ldScript, organizationSchema } from "../lib/schema";
 
 function NotFoundComponent() {
   return (
@@ -89,56 +90,7 @@ export const Route = createRootRoute({
       { name: "twitter:image", content: "https://www.autodigix.com/logo.png" },
     ],
     links: [{ rel: "stylesheet", href: appCss }],
-    scripts: [
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "Organization",
-          name: "AutoDigiX",
-          url: "https://www.autodigix.com",
-          logo: "https://www.autodigix.com/logo.png",
-          description:
-            "AutoDigiX is a leading digital marketing agency offering SEO, Google Ads, Meta Ads, social media marketing, AI automation, and web development services.",
-          foundingDate: "2022",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Sidharth Nagar, SR Nagar",
-            addressLocality: "Hyderabad",
-            addressRegion: "Telangana",
-            postalCode: "500038",
-            addressCountry: "IN",
-          },
-          email: "info@autodigix.com",
-          areaServed: [
-            { "@type": "Country", name: "India" },
-            { "@type": "AdministrativeArea", name: "Global" },
-          ],
-          serviceType: [
-            "Digital Marketing Agency",
-            "SEO Agency",
-            "Google Ads Agency",
-            "Meta Ads Agency",
-            "Social Media Marketing",
-            "PPC Agency",
-            "Website Design Company",
-            "AI Automation",
-          ],
-          sameAs: [
-            "https://www.facebook.com/autodigix",
-            "https://www.instagram.com/autodigix",
-            "https://www.linkedin.com/company/autodigix",
-            "https://twitter.com/autodigix",
-          ],
-          contactPoint: {
-            "@type": "ContactPoint",
-            telephone: "+91-8639191907",
-            contactType: "customer service",
-            availableLanguage: ["English", "Hindi"],
-          },
-        }),
-      },
-    ],
+    scripts: [ldScript(organizationSchema)],
   }),
   component: RootComponent,
   notFoundComponent: NotFoundComponent,

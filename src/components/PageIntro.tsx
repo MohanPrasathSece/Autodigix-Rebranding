@@ -37,7 +37,7 @@ export function PageIntro() {
               AutoDigiX
             </motion.div>
             <motion.div className="overflow-hidden pb-[0.6em] -mb-[0.6em] pt-[0.2em] -mt-[0.2em]">
-              <motion.h1
+              <motion.div
                 initial={{ y: "120%" }}
                 animate={{ y: "0%" }}
                 exit={{ y: "-120%" }}
@@ -45,7 +45,7 @@ export function PageIntro() {
                 className="font-display text-5xl md:text-8xl text-[var(--beige-light)] leading-normal"
               >
                 AutoDigiX
-              </motion.h1>
+              </motion.div>
             </motion.div>
             <motion.div
               initial={{ scaleX: 0 }}

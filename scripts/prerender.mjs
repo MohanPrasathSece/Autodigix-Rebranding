@@ -11,7 +11,8 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
 const ssrOut = path.join(root, "node_modules", ".prerender");
 
-// Pages to prerender. Blog posts are added from src/data/blogsData.ts.
+// Pages to prerender. Service pages and blog posts are added from
+// src/data/servicePages.ts and src/data/blogsData.ts.
 const STATIC_ROUTES = [
   "/",
   "/services",
@@ -73,7 +74,7 @@ async function main() {
   // Browser-only globals some components touch while rendering.
   globalThis.window ??= undefined;
 
-  const { render, BLOG_POSTS } = await import(
+  const { render, BLOG_POSTS, SERVICE_PAGES } = await import(
     pathToFileURL(path.join(ssrOut, "entry-prerender.mjs")).href
   );
 
@@ -81,7 +82,11 @@ async function main() {
   // Keep the plain app page for any address that isn't prerendered (404s, redirects).
   await fs.writeFile(path.join(dist, "app-shell.html"), template);
 
-  const routes = [...STATIC_ROUTES, ...BLOG_POSTS.map((p) => `/blogs/${p.slug}`)];
+  const routes = [
+    ...STATIC_ROUTES,
+    ...SERVICE_PAGES.map((s) => `/services/${s.slug}`),
+    ...BLOG_POSTS.map((p) => `/blogs/${p.slug}`),
+  ];
   const base = stripPageHead(template);
   let ok = 0;
   const failed = [];

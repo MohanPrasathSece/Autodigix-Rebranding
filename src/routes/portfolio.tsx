@@ -3,21 +3,23 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal, RevealText, CinematicTitle } from "../components/Reveal";
+import { CaseStudyList } from "../components/CaseStudyList";
+import { CASE_STUDIES } from "../data/caseStudies";
 
 export const Route = createFileRoute("/portfolio")({
   head: () => ({
     meta: [
-      { title: "Portfolio & Crypto Case Studies · AutoDigiX" },
+      { title: "Portfolio: Brand & Web3 Projects · AutoDigiX" },
       {
         name: "description",
         content:
-          "View our portfolio of successful Web3 and cryptocurrency projects showcasing ROI driven by our digital marketing and AI automation strategies.",
+          "Selected AutoDigiX projects across premium home products, healthcare, retail and Web3, covering digital marketing, websites and AI automation.",
       },
-      { property: "og:title", content: "Portfolio & Crypto Case Studies · AutoDigiX" },
+      { property: "og:title", content: "Portfolio: Brand & Web3 Projects · AutoDigiX" },
       {
         property: "og:description",
         content:
-          "View our portfolio of successful Web3 and cryptocurrency projects showcasing ROI driven by our digital marketing and AI automation strategies.",
+          "Selected AutoDigiX projects across premium home products, healthcare, retail and Web3, covering digital marketing, websites and AI automation.",
       },
       { property: "og:url", content: "https://www.autodigix.com/portfolio" },
     ],
@@ -28,8 +30,8 @@ export const Route = createFileRoute("/portfolio")({
         children: JSON.stringify({
           "@context": "https://schema.org",
           "@type": "CollectionPage",
-          name: "Portfolio & Crypto Case Studies",
-          description: "View our portfolio of successful Web3 and cryptocurrency projects showcasing ROI driven by our digital marketing and AI automation strategies.",
+          name: "AutoDigiX Portfolio: Brand & Web3 Projects",
+          description: "Selected AutoDigiX projects across premium home products, healthcare, retail and Web3, covering digital marketing, websites and AI automation.",
           url: "https://www.autodigix.com/portfolio"
         }),
       }
@@ -325,6 +327,20 @@ function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      {CASE_STUDIES.length > 0 && (
+        <section id="case-studies" className="py-20 px-6 bg-[var(--beige)] border-t border-[var(--ink)]/10">
+          <div className="max-w-7xl mx-auto">
+            <div className="text-[10px] uppercase tracking-[0.35em] text-[var(--gold)] font-medium mb-3">
+              Case studies
+            </div>
+            <h2 className="font-display text-3xl md:text-5xl text-[var(--ink)] font-light mb-10">
+              Client results
+            </h2>
+            <CaseStudyList items={CASE_STUDIES} />
+          </div>
+        </section>
+      )}
     </>
   );
 }
