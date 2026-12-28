@@ -1,4 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { SERVICE_PAGES } from "../data/servicePages";
 import { useRef, useState, useEffect } from "react";
 import { motion, AnimatePresence, useScroll, useTransform } from "framer-motion";
 import {
@@ -78,7 +79,7 @@ export const Route = createFileRoute("/services")({
                 serviceType: ["SEO Agency", "Local SEO Services", "SEO Optimization"],
                 description: "On-page, technical, and local SEO services to improve organic rankings.",
                 provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
-                url: "https://www.autodigix.com/services?service=seo-optimization",
+                url: "https://www.autodigix.com/services/seo-optimization",
               },
             },
             {
@@ -90,7 +91,7 @@ export const Route = createFileRoute("/services")({
                 serviceType: ["Google Ads Agency", "Meta Ads Agency", "PPC Management"],
                 description: "Paid traffic campaigns optimized for conversions and high ROAS.",
                 provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
-                url: "https://www.autodigix.com/services?service=google-meta-ads",
+                url: "https://www.autodigix.com/services/google-meta-ads",
               },
             },
             {
@@ -114,7 +115,7 @@ export const Route = createFileRoute("/services")({
                 serviceType: ["AI Automation", "Workflow Automation"],
                 description: "Automated workflows using N8N, Zapier, and Make that eliminate operational overhead.",
                 provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
-                url: "https://www.autodigix.com/services?service=ai-automations",
+                url: "https://www.autodigix.com/services/ai-automations",
               },
             },
             {
@@ -126,7 +127,7 @@ export const Route = createFileRoute("/services")({
                 serviceType: ["Software Engineering", "Full-Stack Development"],
                 description: "Scalable backend architectures and full-stack software solutions.",
                 provider: { "@type": "Organization", name: "AutoDigiX", url: "https://www.autodigix.com" },
-                url: "https://www.autodigix.com/services?service=software-development",
+                url: "https://www.autodigix.com/services/software-development",
               },
             },
             {
@@ -481,6 +482,35 @@ function ServicesPage() {
         </div>
       </section>
 
+      <section className="py-20 px-6 bg-[var(--beige)] border-t border-[var(--ink)]/10">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-[10px] uppercase tracking-[0.35em] text-[var(--gold)] font-medium mb-2">
+            Service guides
+          </div>
+          <h2 className="font-display text-3xl md:text-5xl text-[var(--ink)] font-light">
+            What each service is, who it's for and how long it takes
+          </h2>
+          <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {SERVICE_PAGES.map((p) => (
+              <Link
+                key={p.slug}
+                to="/services/$slug"
+                params={{ slug: p.slug }}
+                className="group rounded-3xl border border-[var(--ink)]/10 bg-[var(--beige-light)] p-7 hover:border-[var(--ink)]/30 transition flex flex-col justify-between min-h-[220px]"
+              >
+                <div>
+                  <h3 className="font-display text-2xl text-[var(--ink)] font-light mb-3">{p.name}</h3>
+                  <p className="text-sm text-[var(--ink-soft)] leading-relaxed">{p.whatItIs}</p>
+                </div>
+                <span className="mt-6 inline-flex items-center gap-1.5 text-xs font-medium text-[var(--gold)]">
+                  Read the {p.name} guide <ArrowUpRight className="w-3.5 h-3.5" />
+                </span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <StackedCards />
 
       {/* Detail Modal for each Service */}
@@ -547,8 +577,16 @@ function ServicesPage() {
                     </li>
                   ))}
                 </ul>
-                <div className="mt-10">
+                <div className="mt-10 flex flex-wrap items-center gap-4">
                   <MagneticButton href="/contact">Discuss this service</MagneticButton>
+                  {SERVICE_PAGES.some((p) => p.slug === openItem.id) && (
+                    <a
+                      href={`/services/${openItem.id}`}
+                      className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--ink)] underline underline-offset-4 hover:text-[var(--gold)]"
+                    >
+                      Read the full guide <ArrowUpRight className="w-4 h-4" />
+                    </a>
+                  )}
                 </div>
               </div>
             </motion.div>

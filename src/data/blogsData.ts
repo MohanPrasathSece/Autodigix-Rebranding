@@ -50,6 +50,179 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "ai-calling-agent-cost-india",
+    slug: "ai-calling-agent-cost-india",
+    title: "How Much Does an AI Calling Agent Cost to Run for a Small Business in India?",
+    seoTitle: "AI Calling Agent Cost in India (2026): What a Small Business Pays | AutoDigiX",
+    metaDescription:
+      "What an AI calling agent costs to run for an Indian small business in 2026: per-minute rates, phone lines, setup, upkeep and TRAI rules, with a worked monthly example.",
+    focusKeyphrase: "AI calling agent cost in India",
+    excerpt:
+      "Per-minute rates, phone lines, setup and upkeep, the TRAI rules that affect outbound calls, and a worked example of a month's running cost.",
+    category: "AI & Automation",
+    date: "December 28, 2026",
+    isoDate: "2026-12-28T10:00:00+05:30",
+    readTime: "7 min read",
+    bannerImage: "/blog6-banner.png",
+    bannerAlt: "AI Calling Agent Cost in India: What a Small Business Pays to Run One - AutoDigiX",
+    author: {
+      name: "AutoDigiX Team",
+      role: "AI Automation & AI Agents",
+      avatar: "/logo.png",
+      bio: "The AI automation team at AutoDigiX, building AI calling agents, WhatsApp automations and workflow automations for growing businesses.",
+    },
+    tags: [
+      "AI calling agent",
+      "AI voice agent",
+      "AI calling agent cost",
+      "AI voice agent pricing India",
+      "small business",
+      "TRAI",
+      "AI automation",
+    ],
+    stats: "Cost Guide, December 2026",
+    content: {
+      overview: [
+        "Short answer: in India, most ready-made AI calling agent platforms charge by the connected minute. In December 2026, MyOperator's comparison of Indian vendors put headline rates at about ₹5.5 to ₹6 per minute, and global builder platforms such as Retell AI list about $0.07 to $0.44 per minute depending on the AI model and voice. On top of the minutes, a business pays for a phone number, a one-time setup and ongoing upkeep.",
+        "This guide breaks down each part of the cost, shows what a month might look like for a small business, explains the TRAI rules that affect outbound AI calls, and lists the choices that raise or lower the bill. Prices change often, so check each provider's current price page before you decide.",
+      ],
+      keyTakeaways: [
+        "Running cost is mostly minutes: the number of calls times the average call length times the per-minute rate.",
+        "Indian platforms advertise roughly ₹5.5 to ₹6 per connected minute (December 2026); some charge per call instead.",
+        "A phone number usually costs a few hundred rupees a month, and telephony may or may not be included in the per-minute rate.",
+        "Setup and upkeep (scripts, integrations, testing and improvements) are separate from minutes and vary most between providers.",
+        "Outbound AI calls in India must follow TRAI's commercial communication rules, including declaring automated calling to your telecom provider.",
+      ],
+      sections: [
+        {
+          heading: "The 5 Parts of an AI Calling Agent's Cost",
+          paragraphs: [
+            "Whether you use a ready-made Indian platform or a custom build, the bill is made of the same five parts:",
+          ],
+          bullets: [
+            "Talk time (per-minute rate): the AI voice, speech recognition and language model that run the conversation. Ready-made platforms bundle these into one rate; builder platforms list each part separately.",
+            "Telephony: the cost of carrying the call over the phone network. Some platforms include it; others add it per minute. For example, Plivo lists Indian domestic calls at ₹0.38 per minute, billed in 30-second steps (December 2026).",
+            "Phone number: a business number for the agent to call from or answer on, usually a monthly rental. Plivo lists Indian numbers at ₹200 a month and Ringg AI lists ₹499 a month.",
+            "Setup: writing the call script, connecting your CRM, calendar or WhatsApp, choosing the voice and languages, and testing. This is usually a one-time cost.",
+            "Upkeep: reviewing call recordings, improving answers, updating offers and fixing integrations. This is usually monthly, or included in a plan.",
+          ],
+          highlight: "Minutes are the cost that grows with your business. Setup and upkeep are where providers differ most.",
+        },
+        {
+          heading: "What the Per-Minute Rates Look Like in December 2026",
+          paragraphs: [
+            "Published rates move every few months, so treat these as a snapshot from public price pages and comparisons in December 2026:",
+          ],
+          bullets: [
+            "Indian ready-made platforms: MyOperator's 2026 comparison lists headline rates of about ₹5.5 to ₹6 per minute, for example Ringg AI at ₹6 per connected minute with telephony included, and Bolna AI from $0.06 per minute plus telephony and a platform fee.",
+            "Per-call pricing: some outbound lead qualification services charge per call instead, starting at about ₹8 per call in the same comparison.",
+            "Global builder platforms: Retell AI lists $0.07 to $0.44 per minute (roughly ₹6 to ₹40), depending on the AI model and voice chosen, before telephony.",
+            "Monthly plans: some self-serve tools start at a few hundred rupees a month with a set number of credits, which can suit very low call volumes.",
+          ],
+          postParagraphs: [
+            "The cheapest headline rate is not always the cheapest agent. Check whether telephony, Indian languages, call recording, analytics and extra simultaneous calls are included, because each can add to the per-minute cost.",
+          ],
+        },
+        {
+          heading: "A Worked Example: One Month for a Small Clinic",
+          paragraphs: [
+            "Say a clinic uses an AI calling agent to answer enquiries and send appointment reminder calls. It handles 1,000 calls a month and each call lasts 2 minutes on average.",
+          ],
+          bullets: [
+            "Talk time: 1,000 calls × 2 minutes = 2,000 minutes a month.",
+            "At ₹6 per minute with telephony included, that is about ₹12,000 a month in minutes.",
+            "Add a phone number at a few hundred rupees a month.",
+            "Add the provider's setup and upkeep charges, which vary widely and are best compared as a quote.",
+          ],
+          postParagraphs: [
+            "The same maths works for any business: multiply your expected calls by the average call length and the per-minute rate, then add the fixed monthly charges. Cutting the average call from 2 minutes to 1.5 minutes cuts the minutes bill by a quarter.",
+          ],
+          highlight: "Monthly minutes cost = calls × average minutes per call × rate per minute.",
+        },
+        {
+          heading: "TRAI Rules That Affect Outbound AI Calls",
+          paragraphs: [
+            "Inbound calls, where customers call you, are simple. Outbound AI calls need more care. TRAI's amended commercial communication rules, announced on 18 September 2026, bring automated and AI voice calls into the anti-spam framework:",
+          ],
+          bullets: [
+            "Businesses must declare automated (application-to-person) calling, and the numbers they will use, to their telecom provider. Undeclared automated calls are treated as unsolicited commercial communication.",
+            "Calls from the designated commercial series, such as 140xx and 1600xx numbers, are not flagged as spam for recipients.",
+            "Telecom providers use AI-based detection to flag spam callers, and repeated flags can lead to re-verification or barred outgoing calls.",
+            "Commercial calls based on a customer's own enquiry may be made for seven days after that enquiry, if the enquiry is kept in a verifiable form; beyond that you need the customer's consent.",
+          ],
+          postParagraphs: [
+            "Ask any provider how they handle declaration, number series, consent records and Do Not Disturb checks before you start outbound calling. The rules apply to the business, not only to the software.",
+          ],
+          highlight: "Start with inbound calls and reminders to customers who asked to hear from you. They are cheaper to run and simpler to keep compliant.",
+        },
+        {
+          heading: "How to Keep the Running Cost Down",
+          paragraphs: ["A few choices make the biggest difference to the monthly bill:"],
+          bullets: [
+            "Start with one job, such as answering missed calls or sending reminders, and add more once it works.",
+            "Keep scripts short and let the agent hand off to a person for complex questions, so calls don't run long.",
+            "Use a simpler AI model for simple scripts; premium models and voices cost several times more per minute.",
+            "Only pay for the languages and simultaneous calls you actually need.",
+            "Track cost per booked appointment or qualified lead, not just cost per minute.",
+          ],
+          links: [
+            { text: "AI automation services", href: "/services/ai-automations" },
+            { text: "How AI calling agents work", href: "/blogs/ai-calling-agents-small-businesses" },
+            { text: "Book a call with AutoDigiX", href: "https://calendar.app.google/J3LeEzBQJyJXbTrFA", external: true },
+          ],
+        },
+        {
+          heading: "Sources",
+          paragraphs: [
+            "Rates and rules in this article come from public pages read in December 2026. Check each page for current figures before you decide.",
+          ],
+          links: [
+            { text: "MyOperator: Voice AI agent pricing in India (2026)", href: "https://myoperator.com/blog/voice-ai-agent-pricing-india-2026", external: true },
+            { text: "Retell AI pricing", href: "https://retellai.com/pricing", external: true },
+            { text: "Plivo voice pricing for India", href: "https://www.plivo.com/voice/pricing/in/", external: true },
+            { text: "TRAI press release No. 119 of 2026", href: "https://www.trai.gov.in/sites/default/files/2026-09/PR_No119of2026.pdf", external: true },
+          ],
+        },
+      ],
+      actionChecklist: [
+        "Estimate your monthly calls and the average call length.",
+        "Decide whether you need inbound calls, outbound calls or both.",
+        "List the languages and integrations (CRM, calendar, WhatsApp) the agent needs.",
+        "Compare per-minute rates with telephony, number rental and extras included.",
+        "Ask each provider for setup and upkeep costs in writing.",
+        "For outbound calls, confirm TRAI declaration, number series and consent records.",
+        "Track cost per booked appointment or qualified lead after launch.",
+      ],
+      faqs: [
+        {
+          question: "How much does an AI calling agent cost per minute in India?",
+          answer:
+            "In December 2026, Indian ready-made platforms advertised about ₹5.5 to ₹6 per connected minute, according to MyOperator's comparison. Global builder platforms such as Retell AI list about $0.07 to $0.44 per minute depending on the AI model and voice, before telephony. Check whether telephony and extras are included.",
+        },
+        {
+          question: "What is the monthly cost of an AI calling agent for a small business?",
+          answer:
+            "Multiply your monthly calls by the average call length and the per-minute rate, then add the phone number rental, setup and upkeep. For example, 1,000 two-minute calls at ₹6 per minute is about ₹12,000 a month in minutes, before the number, setup and upkeep.",
+        },
+        {
+          question: "Is an AI calling agent cheaper than a human telecaller?",
+          answer:
+            "For high volumes of repetitive calls, such as reminders, basic enquiries and lead qualification, an AI agent is usually cheaper per call and works at any hour. Complex, sensitive or high-value conversations still need a person, so most businesses use AI for the routine calls and pass the rest to their team.",
+        },
+        {
+          question: "Are AI calling agents legal for business calls in India?",
+          answer:
+            "Yes, if they follow TRAI's commercial communication rules. Since the amendments announced on 18 September 2026, businesses must declare automated calling and the numbers used to their telecom provider, and promotional calls need customer consent. Undeclared automated calls are treated as spam.",
+        },
+        {
+          question: "Can an AI calling agent speak Hindi, Telugu and other Indian languages?",
+          answer:
+            "Yes. Several Indian platforms support many Indian languages, from about 8 to over 100 depending on the provider. Language support can affect the voice quality and sometimes the price, so test the agent in each language your customers use.",
+        },
+      ],
+    },
+  },
+  {
     "id": "whatsapp-automation-small-business",
     "slug": "whatsapp-automation-small-business",
     "title": "WhatsApp Automation for Small Businesses: What to Automate First",
@@ -145,7 +318,7 @@ export const BLOG_POSTS: BlogPost[] = [
             },
             {
               "text": "AI automation services",
-              "href": "/services?service=ai-automations"
+              "href": "/services/ai-automations"
             }
           ],
           "highlight": "One use case, clear handoff rules and weekly checks make a WhatsApp automation that customers actually like."
@@ -343,7 +516,7 @@ export const BLOG_POSTS: BlogPost[] = [
             },
             {
               "text": "AI automation services",
-              "href": "/services?service=ai-automations"
+              "href": "/services/ai-automations"
             },
             {
               "text": "Contact AutoDigiX",
@@ -751,7 +924,7 @@ export const BLOG_POSTS: BlogPost[] = [
           links: [
             {
               text: "SEO services",
-              href: "/services?service=seo-optimization",
+              href: "/services/seo-optimization",
             },
           ],
         },
@@ -836,7 +1009,7 @@ export const BLOG_POSTS: BlogPost[] = [
             },
             {
               text: "AI automation",
-              href: "/services?service=ai-automations",
+              href: "/services/ai-automations",
             },
           ],
         },

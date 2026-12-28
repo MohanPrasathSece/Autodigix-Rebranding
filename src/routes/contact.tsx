@@ -3,6 +3,7 @@ import { useRef, useState, type FormEvent } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { Mail, MapPin, Phone, Send, Check, Calendar, ArrowUpRight, Instagram, Linkedin, Twitter, Facebook } from "lucide-react";
 import { Reveal, RevealText } from "../components/Reveal";
+import { ldScript, localBusinessSchema, LOCAL_BUSINESS_ID, ADDRESS_TEXT, BUSINESS } from "../lib/schema";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -84,6 +85,7 @@ export const Route = createFileRoute("/contact")({
           },
         }),
       },
+      ldScript(localBusinessSchema),
       {
         type: "application/ld+json",
         children: JSON.stringify({
@@ -93,34 +95,7 @@ export const Route = createFileRoute("/contact")({
           description:
             "Contact AutoDigiX for digital marketing, SEO, Google Ads, Meta Ads, social media, website development and AI automation services.",
           url: "https://www.autodigix.com/contact",
-          mainEntity: {
-            "@type": "LocalBusiness",
-            name: "AutoDigiX",
-            url: "https://www.autodigix.com",
-            telephone: "+91-8639191907",
-            email: "info@autodigix.com",
-            address: {
-              "@type": "PostalAddress",
-              addressCountry: "IN",
-              addressRegion: "India",
-            },
-            areaServed: [
-              { "@type": "Country", name: "India" },
-              { "@type": "AdministrativeArea", name: "Global" },
-            ],
-            openingHoursSpecification: {
-              "@type": "OpeningHoursSpecification",
-              dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-              opens: "09:00",
-              closes: "18:00",
-            },
-            contactPoint: {
-              "@type": "ContactPoint",
-              telephone: "+91-8639191907",
-              contactType: "customer service",
-              availableLanguage: ["English", "Hindi"],
-            },
-          },
+          mainEntity: { "@id": LOCAL_BUSINESS_ID },
         }),
       },
     ],
@@ -272,6 +247,7 @@ function ContactPage() {
                     link: "mailto:info@autodigix.com",
                   },
                   { icon: Phone, label: "Phone", value: "+91 8639191907", link: "tel:+918639191907" },
+                  { icon: MapPin, label: "Office", value: ADDRESS_TEXT, link: BUSINESS.mapsUrl },
                 ].map((c) => (
                   <motion.div
                     key={c.label}

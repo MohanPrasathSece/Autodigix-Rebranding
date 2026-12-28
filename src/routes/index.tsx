@@ -9,6 +9,7 @@ import { CoursesSection } from "../components/sections/CoursesSection";
 import { Testimonials } from "../components/sections/Testimonials";
 import { LogoMarquee } from "../components/sections/LogoMarquee";
 import { FAQSection, faqs } from "../components/sections/FAQSection";
+import { ldScript, localBusinessSchema, faqPageSchema } from "../lib/schema";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -47,7 +48,7 @@ export const Route = createFileRoute("/")({
           headline: "Digital Marketing Agency for Business Growth",
           keywords: "digital marketing agency, digital marketing near me, online marketing agency",
           isPartOf: { "@id": "https://www.autodigix.com/#website" },
-          about: { "@type": "Organization", name: "AutoDigiX" },
+          about: { "@id": "https://www.autodigix.com/#organization" },
           hasPart: [
             {
               "@type": "WebPageElement",
@@ -94,61 +95,13 @@ export const Route = createFileRoute("/")({
           },
         }),
       },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "LocalBusiness",
-          "@id": "https://www.autodigix.com/#organization",
-          name: "AutoDigiX",
-          image: "https://www.autodigix.com/logo.png",
-          description:
-            "AutoDigiX helps businesses scale with data-driven performance marketing, AI automation systems, and growth strategies in India and globally.",
-          url: "https://www.autodigix.com",
-          telephone: "+91-8639191907",
-          priceRange: "₹₹",
-          address: {
-            "@type": "PostalAddress",
-            streetAddress: "Sidharth Nagar, SR Nagar",
-            addressLocality: "Hyderabad",
-            addressRegion: "Telangana",
-            postalCode: "500038",
-            addressCountry: "IN",
-          },
-          email: "info@autodigix.com",
-          areaServed: [
-            { "@type": "Country", name: "India" },
-            { "@type": "AdministrativeArea", name: "Global" },
-          ],
-          serviceType: [
-            "Digital Marketing Agency",
-            "Online Marketing Agency",
-            "SEO Agency",
-            "Google Ads Agency",
-            "Meta Ads Agency",
-            "Social Media Marketing",
-            "AI Automation",
-          ],
-          sameAs: [
-            "https://www.facebook.com/autodigix",
-            "https://www.instagram.com/autodigix",
-            "https://www.linkedin.com/company/autodigix",
-            "https://twitter.com/autodigix",
-          ],
-        }),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: faqs.map((f) => ({
-            "@type": "Question",
-            name: f.q,
-            acceptedAnswer: { "@type": "Answer", text: f.a },
-          })),
-        }),
-      },
+      ldScript(localBusinessSchema),
+      ldScript(
+        faqPageSchema(
+          faqs.map((f) => ({ question: f.q, answer: f.a })),
+          "https://www.autodigix.com/",
+        ),
+      ),
     ],
   }),
 

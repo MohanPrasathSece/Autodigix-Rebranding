@@ -73,3 +73,4 @@ export async function render(
 }
 
 export { BLOG_POSTS } from "./data/blogsData";
+export { SERVICE_PAGES } from "./data/servicePages";
